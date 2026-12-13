@@ -1,0 +1,32 @@
+:root { --bg:#fdfdfb; --ink:#161616; --mute:#8a8a85; --line:#e4e4de; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font:14px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace; }
+a { color:inherit; }
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 28px; }
+header b { font-weight:600; }
+main { display:grid; grid-template-columns:minmax(280px,420px) 1fr; gap:48px; padding:12px 28px 60px; max-width:1100px; margin:0 auto; }
+h1 { font:400 26px/1.25 ui-monospace,Menlo,monospace; margin:0 0 6px; }
+p.sub { color:var(--mute); margin:0 0 24px; }
+label { display:block; color:var(--mute); margin:14px 0 4px; }
+input[type=text] { width:100%; padding:8px 10px; border:1px solid var(--line); background:#fff; font:inherit; color:inherit; }
+button { font:inherit; cursor:pointer; padding:10px 16px; border:1px solid var(--ink); background:var(--ink); color:#fff; }
+button.ghost { background:transparent; color:var(--ink); }
+button:disabled { opacity:.45; cursor:default; }
+button:focus-visible, input:focus-visible { outline:2px solid #2b59ff; outline-offset:2px; }
+.drop { display:block; padding:28px; border:1px dashed var(--mute); text-align:center; cursor:pointer; color:var(--mute); margin-bottom:6px; }
+.drop input { display:none; }
+.slot { display:flex; gap:10px; align-items:center; margin-top:10px; }
+.slot img { width:44px; height:44px; object-fit:cover; }
+.row { display:flex; gap:10px; margin-top:22px; flex-wrap:wrap; }
+.stage { display:flex; flex-direction:column; align-items:center; gap:10px; }
+canvas { width:100%; max-width:340px; aspect-ratio:9/16; border:1px solid var(--line); background:var(--bg); }
+.note { color:var(--mute); font-size:12px; }
+@media (max-width:760px){ main{ grid-template-columns:1fr; gap:28px; } }
+.sec { border-top:1px solid var(--line); padding:16px 0 12px; }
+.sec .slot { margin:0 0 8px; }
+.sec .drop { padding:12px; margin:8px 0 0; }
+.thumbs { display:flex; gap:10px; flex-wrap:wrap; }
+.thumbs > div { position:relative; }
+.thumbs img { width:56px; height:56px; object-fit:cover; display:block; }
+.thumbs button { position:absolute; top:-7px; right:-7px; padding:0 6px; line-height:18px; font-size:12px; background:var(--bg); }
