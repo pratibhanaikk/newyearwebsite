@@ -1,4 +1,4 @@
-# recapreel
+# happynewyear
 
 Photos in, short "how things have changed" recap video out (1080x1920, ~11-14 s).
 Next.js 14 + Google sign-in (NextAuth) + Razorpay payments + Upstash Redis for credits.
